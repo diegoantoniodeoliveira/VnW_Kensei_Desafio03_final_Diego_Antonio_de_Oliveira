@@ -1,0 +1,41 @@
+─$ ftp 98.95.207.28 21                      
+Connected to 98.95.207.28.
+220 (vsFTPd 3.0.5)
+Name (98.95.207.28:kali): anonymous
+331 Please specify the password.
+Password: 
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> ls -l
+229 Extended Passive Mode Entered (|||21101|)
+150 Here comes the directory listing.
+-rwxr-xr-x    1 1000     1000         1110 Nov 17 14:28 Dockerfile
+drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 confidential
+drwxr-xr-x    4 0        0            4096 Nov 17 17:55 ftp
+drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 public
+-rwxr-xr-x    1 1000     1000          135 Nov 17 14:28 users.conf
+-rwxr-xr-x    1 1000     1000          329 Nov 17 14:28 welcome.txt
+226 Directory send OK.
+ftp> 
+
+─$ ftp 98.95.207.28 21                      
+Connected to 98.95.207.28.
+220 (vsFTPd 3.0.5)
+Name (98.95.207.28:kali): anonymous
+331 Please specify the password.
+Password: 
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> ls -l
+229 Extended Passive Mode Entered (|||21101|)
+150 Here comes the directory listing.
+-rwxr-xr-x    1 1000     1000         1110 Nov 17 14:28 Dockerfile
+drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 confidential
+drwxr-xr-x    4 0        0            4096 Nov 17 17:55 ftp
+drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 public
+-rwxr-xr-x    1 1000     1000          135 Nov 17 14:28 users.conf
+-rwxr-xr-x    1 1000     1000          329 Nov 17 14:28 welcome.txt
+226 Directory send OK.
+ftp> 
